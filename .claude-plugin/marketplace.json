@@ -1,0 +1,10 @@
+{
+  "name": "skillswitch-plugins",
+  "owner": { "name": "SkillSwitch" },
+  "plugins": [
+    {
+      "name": "skillswitch",
+      "source": "./plugins/skillswitch"
+    }
+  ]
+}
